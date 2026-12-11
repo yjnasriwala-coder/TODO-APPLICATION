@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">TODO APP</string>
+    <string name="home">Home</string>
+    <string name="category">Category</string>
+    <string name="categories_header">Categories</string>
+    <string name="create_todo">Create Todo</string>
+    <string name="todos_by_category">Todos by Category</string>
+    <string name="empty_todos">Add your todo list</string>
+    <string name="empty_categories">No categories yet. Tap + to add one.</string>
+    <string name="empty_by_category">No todos in this category</string>
+    <string name="todo_title">Todo title</string>
+    <string name="todo_title_hint">Cook food</string>
+    <string name="todo_description">Todo description</string>
+    <string name="todo_description_hint">Cook rice and curry</string>
+    <string name="todo_date">Date (YYYY-MM-DD)</string>
+    <string name="select_category">Select a category</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="category_form">Category Form</string>
+    <string name="category_name">Category name</string>
+    <string name="category_description">Category description</string>
+    <string name="confirm_delete">Are you sure you want to delete?</string>
+    <string name="success">Success</string>
+    <string name="deleted">Deleted successfully</string>
+    <string name="title_required">Please enter a title</string>
+    <string name="name_required">Please enter a category name</string>
+    <string name="drawer_title">ToDo App</string>
+    <string name="drawer_subtitle">Categories</string>
+    <string name="open_drawer">Open menu</string>
+    <string name="close_drawer">Close menu</string>
+</resources>
